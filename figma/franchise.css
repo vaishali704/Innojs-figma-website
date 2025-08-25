@@ -1,0 +1,99 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+header {
+  background-color: white;
+  position: sticky;
+  top: 0%;
+  padding: 10px 0px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 30px auto;
+  max-width: 90%;
+}
+ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+li {
+  list-style-type: none;
+}
+li a {
+  text-decoration: none;
+  color: black;
+}
+li a:hover {
+  color: #2fa80a;
+}
+li button {
+  padding: 10px 20px;
+  background-color: #77b962;
+  color: white;
+  border: none;
+  box-shadow: 5px 5px 10px 0px #77b962;
+}
+
+.main-sec {
+  max-width: 80%;
+  margin: 10px auto;
+  display: flex;
+  text-align: left;
+  justify-content: flex-start;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+.last-sec {
+  max-width: 80%;
+  margin: 30px auto;
+}
+.top-1 p {
+  font-weight: bolder;
+  font-size: 50px;
+}
+.top-1 p span {
+  background: linear-gradient(to right, #03b803, #a1f51a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.top-2 {
+  font-weight: bold;
+  font-size: 47px;
+}
+.flag {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 100px;
+  margin: 30px auto;
+  border: none;
+  text-align: left;
+  font-weight: bold;
+}
+
+.icon {
+  background-color: grey;
+  border: none;
+  border-radius: 20px;
+  padding: 20px;
+}
+.imgg {
+  height: 70px;
+  width: 70px;
+}
+.text {
+  font-weight: bold;
+  font-size: larger;
+}
+.text p span {
+  color: #417132;
+}
